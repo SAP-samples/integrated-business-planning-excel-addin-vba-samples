@@ -21,7 +21,7 @@ If you need further information about how to work with the SAP IBP, add-in for M
 
 ## Known Issues
 
-Still ActiveX controls are used in the samples and need to be exchanged by Form controls.
+ActiveX controls are used in the samples and need to be exchanged by Form controls if required. The "Migrate this Workbook" function available with Excel add-in version 2602.2.0 and newer can be used, see [SAP Help - Workbook Migration Feature](https://help.sap.com/docs/SAP_INTEGRATED_BUSINESS_PLANNING/b28ffdd739bf45678ef36c44e64652d7/e72a7eb041644d2cb172136248ec3648.html?version=LATEST&ai=true&locale=en-US)
 
 ## How to obtain support
 
